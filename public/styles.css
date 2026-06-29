@@ -26,8 +26,8 @@
   color: #1a3d1a;
   border: 2px solid #1a3d1a;
   padding: 0;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 12px;
+  font-family: Consolas, monospace;
+  font-size: 14px;
   box-sizing: border-box;
 }
 
@@ -68,7 +68,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 8px;
+  font-size: 10px;
   font-weight: bold;
   text-align: center;
   padding: 4px;
@@ -89,7 +89,7 @@
 }
 
 .report-sheet .report-school-name {
-  font-size: 16px;
+  font-size: 18px;
   font-weight: bold;
   margin: 0 0 4px;
   letter-spacing: 0.02em;
@@ -98,9 +98,10 @@
 }
 
 .report-sheet .report-school-address {
-  font-size: 11px;
+  font-size: 13px;
   margin: 0;
   color: #1a3d1a;
+  white-space: pre-line;
 }
 
 .report-sheet .report-title-row {
@@ -115,7 +116,7 @@
 }
 
 .report-sheet .report-title {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -123,7 +124,7 @@
 }
 
 .report-sheet .report-year-term {
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .report-sheet .report-student-line {
@@ -132,7 +133,7 @@
   align-items: baseline;
   gap: 8px 16px;
   margin-bottom: 10px;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .report-sheet .report-student-line span {
@@ -143,7 +144,7 @@
   width: 100%;
   border-collapse: collapse;
   margin-bottom: 12px;
-  font-size: 11px;
+  font-size: 13px;
 }
 
 .report-sheet .report-table th,
@@ -167,13 +168,13 @@
   flex-wrap: wrap;
   gap: 16px 24px;
   margin-bottom: 12px;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .report-sheet .report-grade-key {
   border: 1px solid #1a3d1a;
   padding: 6px 10px;
-  font-size: 10px;
+  font-size: 12px;
   width: fit-content;
   margin-bottom: 12px;
 }
@@ -189,7 +190,7 @@
 
 .report-sheet .report-remarks-section .line {
   margin-bottom: 6px;
-  font-size: 11px;
+  font-size: 13px;
   display: flex;
   align-items: baseline;
   gap: 6px;
@@ -210,7 +211,7 @@
   padding: 10px 14px;
   width: fit-content;
   margin-left: auto;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .report-sheet .report-fees-box strong {
@@ -225,7 +226,7 @@
   margin-top: 16px;
   padding-top: 12px;
   border-top: 1px solid #1a3d1a;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.45;
   color: #1a3d1a;
 }
@@ -239,8 +240,22 @@
 
 .report-sheet .report-beetle-footer-name {
   font-weight: 700;
-  font-size: 12px;
+  font-size: 14px;
   margin-bottom: 2px;
+}
+
+.report-sheet .report-beetle-footer-contact {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #9ca3af;
+}
+
+.report-sheet .report-beetle-footer-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  fill: currentColor;
 }
 
 /* Report modal: transparent overlay with blurred background */
